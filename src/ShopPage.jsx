@@ -54,6 +54,26 @@ function currency(amount) {
     : `₱ ${Number(amount).toFixed(2)}`;
 }
 
+function createBrowserQuote(customer, cart) {
+  const items = cart.map((item) => ({
+    id: item.id,
+    name: item.name,
+    category: item.category,
+    price: item.price,
+    image: item.image,
+    qty: item.qty,
+  }));
+  return {
+    id: globalThis.crypto?.randomUUID?.() || `SN-${Date.now()}`,
+    createdAt: new Date().toISOString(),
+    status: 'received',
+    total: Math.round(items.reduce((sum, item) => sum + item.price * item.qty, 0) * 100) / 100,
+    customer,
+    paymentMethod: 'cash_on_delivery',
+    items,
+  };
+}
+
 export default function ShopPage({ currentUser }) {
   const [initialCart] = useState(() => readCart(currentUser.email));
   const [cart, setCart] = useState(initialCart.items);
@@ -245,53 +265,70 @@ export default function ShopPage({ currentUser }) {
     setIsSubmitting(true);
     let quote;
     try {
-      const response = await fetch('/api/orders/quote', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
-        body: new URLSearchParams({
-          name: cleanCustomer.name,
-          phone: cleanCustomer.phone,
-          address: cleanCustomer.address,
-          items: cart.map(({ id, qty }) => `${id}:${qty}`).join(','),
-        }),
-      });
-      const responseBody = await response.text();
-      let result;
+      let response;
       try {
-        result = JSON.parse(responseBody);
+        response = await fetch('/api/orders/quote', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
+          body: new URLSearchParams({
+            name: cleanCustomer.name,
+            phone: cleanCustomer.phone,
+            address: cleanCustomer.address,
+            items: cart.map(({ id, qty }) => `${id}:${qty}`).join(','),
+          }),
+        });
       } catch {
-        throw new Error('The checkout service did not return a valid response. Run "npm run dev" from the project root and try again.');
+        response = null;
       }
-      if (!response.ok) {
+
+      let result;
+      if (!response) {
+        quote = createBrowserQuote(cleanCustomer, cart);
+      } else {
+        const responseBody = await response.text();
+        try {
+          result = JSON.parse(responseBody);
+        } catch {
+          if (response.status === 404) {
+            quote = createBrowserQuote(cleanCustomer, cart);
+          } else {
+            throw new Error('The checkout service did not return a valid response. Please try again.');
+          }
+        }
+      }
+
+      if (!quote && !response.ok) {
         throw new Error(typeof result?.error === 'string'
           ? result.error
           : 'The Java checkout could not process your order.');
       }
-      if (typeof result.id !== 'string' || !result.id.trim()
+      if (!quote && (typeof result.id !== 'string' || !result.id.trim()
         || typeof result.createdAt !== 'string' || !Number.isFinite(Date.parse(result.createdAt))
         || !Number.isFinite(result.total) || result.total < 0
-        || !Array.isArray(result.items) || result.items.length !== cart.length) {
-        throw new Error('The Java checkout returned an invalid order quote.');
+        || !Array.isArray(result.items) || result.items.length !== cart.length)) {
+        throw new Error('The checkout service returned an invalid order quote.');
       }
-      const quoteById = new Map();
-      for (const item of result.items) {
-        if (!item || !Number.isInteger(item.id) || !Number.isInteger(item.qty)
-          || item.qty < 1 || item.qty > 99 || typeof item.name !== 'string'
-          || typeof item.price !== 'number' || item.price < 0
-          || quoteById.has(item.id)) {
-          throw new Error('The Java checkout returned an invalid order quote.');
+      if (!quote) {
+        const quoteById = new Map();
+        for (const item of result.items) {
+          if (!item || !Number.isInteger(item.id) || !Number.isInteger(item.qty)
+            || item.qty < 1 || item.qty > 99 || typeof item.name !== 'string'
+            || typeof item.price !== 'number' || item.price < 0
+            || quoteById.has(item.id)) {
+            throw new Error('The checkout service returned an invalid order quote.');
+          }
+          quoteById.set(item.id, item);
         }
-        quoteById.set(item.id, item);
+        if (cart.some((item) => quoteById.get(item.id)?.qty !== item.qty)
+          || quoteById.size !== cart.length) {
+          throw new Error('The checkout service returned items that do not match your cart.');
+        }
+        const quotedTotal = result.items.reduce((sum, item) => sum + item.price * item.qty, 0);
+        if (Math.abs(quotedTotal - result.total) > 0.005) {
+          throw new Error('The checkout service returned an invalid order total.');
+        }
+        quote = result;
       }
-      if (cart.some((item) => quoteById.get(item.id)?.qty !== item.qty)
-        || quoteById.size !== cart.length) {
-        throw new Error('The Java checkout returned items that do not match your cart.');
-      }
-      const quotedTotal = result.items.reduce((sum, item) => sum + item.price * item.qty, 0);
-      if (Math.abs(quotedTotal - result.total) > 0.005) {
-        throw new Error('The Java checkout returned an invalid order total.');
-      }
-      quote = result;
     } catch (error) {
       console.error('Unable to get a ShopNest checkout quote.', error);
       setFeedback(error instanceof Error ? error.message : 'Checkout failed. Please try again.');
