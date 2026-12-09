@@ -305,7 +305,7 @@ export default function AdminPage() {
   }
 
   if (phase === 'checking') {
-    return <main className="admin-screen"><p className="admin-loading">Checking local demo access…</p></main>;
+    return <main className="admin-screen"><p className="admin-loading">Checking demo staff access…</p></main>;
   }
 
   if (phase === 'error') {
@@ -327,10 +327,10 @@ export default function AdminPage() {
       <main className="admin-screen">
         <section className="admin-login-card">
           <a className="admin-brand" href="home.html"><img src="assets/shopnest-logo.svg" alt="ShopNest" /></a>
-          <p className="admin-eyebrow">LOCAL DEMO STAFF AREA</p>
+          <p className="admin-eyebrow">DEMO STAFF AREA</p>
           <h1>ShopNest Operations</h1>
           <p className="admin-login-copy">{configured
-            ? 'Sign in with your local demo account to manage freshness, inventory, and account recovery.'
+            ? 'Sign in with your browser demo account to manage freshness, inventory, and account recovery.'
             : 'Create the admin account once in this browser. After setup, use these credentials whenever you open the staff page.'}</p>
           {!configured && <p className="admin-config-warning" role="status">Demo-only login. Account data stays in this browser and is not secure for a live website.</p>}
           {feedback && <p className="admin-feedback is-error" role="alert">{feedback}</p>}
@@ -365,7 +365,7 @@ export default function AdminPage() {
         <a className="admin-brand" href="home.html"><img src="assets/shopnest-logo.svg" alt="ShopNest" /></a>
         <div className="admin-topbar-title"><span>STAFF CONSOLE</span><strong>Store Operations</strong></div>
         <div className="admin-account-actions">
-          <span className="admin-session-label">Local demo · {adminEmail}</span>
+          <span className="admin-session-label">Browser demo · {adminEmail}</span>
           <button type="button" onClick={logout}>Sign out</button>
         </div>
       </header>
@@ -387,7 +387,7 @@ export default function AdminPage() {
             <section className="admin-metrics" aria-label="Store overview">
               <MetricCard label="Orders in this browser" value={data.orders.count} detail="Saved ShopNest demo order history" />
               <MetricCard label="Orders today" value={data.orders.todayCount} detail="Based on this browser’s saved orders" />
-              <MetricCard label="Sales today" value={currency(data.orders.todaySales)} detail="Based on local demo order totals" tone="is-accent" />
+              <MetricCard label="Sales today" value={currency(data.orders.todaySales)} detail="Based on browser demo order totals" tone="is-accent" />
               <MetricCard label="Low stock" value={lowStockCount} detail={`At or below ${data.lowStockThreshold} units`} tone={lowStockCount ? 'is-alert' : ''} />
               <MetricCard label="Expiry watch" value={expiryAlertCount} detail={`Expired or due within ${data.expiryWindowDays} days`} tone={expiryAlertCount ? 'is-alert' : ''} />
             </section>
@@ -465,7 +465,7 @@ export default function AdminPage() {
             </section>
           </>
         )}
-        <footer className="admin-footer">ShopNest local demo tools · Updates automatically every 30 seconds · This page is not linked in customer navigation.</footer>
+        <footer className="admin-footer">ShopNest browser demo tools · Updates automatically every 30 seconds · This page is not linked in customer navigation.</footer>
       </main>
     </div>
   );

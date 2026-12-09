@@ -17,10 +17,12 @@ export class AdminApiError extends Error {
   }
 }
 
-function assertLocalDemo() {
-  const hostname = window.location.hostname;
-  if (!import.meta.env.DEV || !['localhost', '127.0.0.1', '::1', '[::1]'].includes(hostname)) {
-    throw new Error('The ShopNest admin login is a local development demo and is unavailable here.');
+function assertAdminEnvironment() {
+  if (typeof window === 'undefined' || !window.localStorage || !window.sessionStorage) {
+    throw new Error('Admin demo storage is unavailable in this browser.');
+  }
+  if (!window.crypto?.subtle) {
+    throw new Error('Secure admin login requires HTTPS or localhost.');
   }
 }
 
@@ -105,17 +107,17 @@ function establishSession(email) {
 }
 
 function requireAdminSession() {
-  assertLocalDemo();
+  assertAdminEnvironment();
   const credentials = readCredentials();
   const session = readStoredJson(SESSION_KEY, null, 'admin session', sessionStorage);
   if (!credentials || !session || session.email !== credentials.email) {
-    throw new AdminApiError('Sign in with the local demo admin account to continue.', 401);
+    throw new AdminApiError('Sign in with the browser demo admin account to continue.', 401);
   }
   return credentials;
 }
 
 export async function getAdminSession() {
-  assertLocalDemo();
+  assertAdminEnvironment();
   const credentials = readCredentials();
   const session = readStoredJson(SESSION_KEY, null, 'admin session', sessionStorage);
   const authenticated = Boolean(credentials && session && session.email === credentials.email);
@@ -127,12 +129,12 @@ export async function getAdminSession() {
 }
 
 export async function setupAdmin(email, password) {
-  assertLocalDemo();
+  assertAdminEnvironment();
   if (readCredentials()) throw new AdminApiError('A demo admin account is already set up in this browser.', 409);
   const normalizedEmail = email.trim().toLowerCase();
   if (!emailPattern.test(normalizedEmail)) throw new Error('Enter a valid admin email address.');
   if (password.length < 6 || password.length > 256) {
-    throw new Error('Choose an admin password between 6 and 256 characters for this local demo.');
+    throw new Error('Choose an admin password between 6 and 256 characters for this browser demo.');
   }
 
   const salt = crypto.getRandomValues(new Uint8Array(16));
@@ -148,7 +150,7 @@ export async function setupAdmin(email, password) {
 }
 
 export async function signInAdmin(email, password) {
-  assertLocalDemo();
+  assertAdminEnvironment();
   const credentials = readCredentials();
   const normalizedEmail = email.trim().toLowerCase();
   if (!credentials || credentials.email !== normalizedEmail || password.length > 256) {
@@ -280,7 +282,7 @@ export async function issuePasswordResetCode(email) {
 }
 
 export async function verifyPasswordResetCode(email, code) {
-  assertLocalDemo();
+  assertAdminEnvironment();
   const normalizedEmail = email.trim().toLowerCase();
   const codes = readResetCodes();
   const entry = codes[normalizedEmail];
@@ -299,7 +301,7 @@ export async function verifyPasswordResetCode(email, code) {
 }
 
 export async function signOutAdmin() {
-  assertLocalDemo();
+  assertAdminEnvironment();
   try {
     sessionStorage.removeItem(SESSION_KEY);
   } catch (error) {
