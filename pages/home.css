@@ -2333,6 +2333,17 @@ body {
   }
 }
 
+@media (min-width: 781px) {
+  .product-detail-image-wrap {
+    overflow: hidden;
+  }
+
+  .product-detail-image {
+    min-width: 0;
+    min-height: 0;
+  }
+}
+
 @media (max-width: 540px) {
   .brand-logo {
     width: min(220px, 72vw);

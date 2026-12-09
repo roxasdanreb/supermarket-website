@@ -255,8 +255,18 @@ export default function ShopPage({ currentUser }) {
           items: cart.map(({ id, qty }) => `${id}:${qty}`).join(','),
         }),
       });
-      const result = await response.json();
-      if (!response.ok) throw new Error(result.error || 'The Java checkout could not process your order.');
+      const responseBody = await response.text();
+      let result;
+      try {
+        result = JSON.parse(responseBody);
+      } catch {
+        throw new Error('The checkout service did not return a valid response. Run "npm run dev" from the project root and try again.');
+      }
+      if (!response.ok) {
+        throw new Error(typeof result?.error === 'string'
+          ? result.error
+          : 'The Java checkout could not process your order.');
+      }
       if (typeof result.id !== 'string' || !result.id.trim()
         || typeof result.createdAt !== 'string' || !Number.isFinite(Date.parse(result.createdAt))
         || !Number.isFinite(result.total) || result.total < 0
