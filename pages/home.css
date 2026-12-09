@@ -1493,6 +1493,9 @@ body {
   max-width: 1120px;
   max-height: 92vh;
   overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+  touch-action: pan-y;
   padding: clamp(18px, 2.5vw, 28px);
   border-radius: 28px;
   scrollbar-color: #9BA88E transparent;
@@ -1990,9 +1993,6 @@ body {
 
 .checkout-order-view .checkout-page-header {
   grid-area: header;
-  position: sticky;
-  top: 0;
-  z-index: 4;
   margin-bottom: 14px;
   padding: 8px 0 12px;
   border-bottom: 1px solid rgba(78, 94, 71, 0.14);
@@ -2005,9 +2005,6 @@ body {
 }
 
 .checkout-order-view .checkout-address-card {
-  position: sticky;
-  top: 84px;
-  z-index: 2;
   margin-bottom: 12px;
   border: 1px solid rgba(78, 94, 71, 0.08);
   box-shadow: 0 10px 22px rgba(48, 57, 43, 0.08);

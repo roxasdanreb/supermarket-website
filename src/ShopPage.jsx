@@ -95,6 +95,12 @@ export default function ShopPage({ currentUser }) {
   const [storageError, setStorageError] = useState('');
   const [isSubmitting, setIsSubmitting] = useState(false);
   const submittingRef = useRef(false);
+  const cartCardRef = useRef(null);
+
+  useEffect(() => {
+    if (!cartOpen || !cartCardRef.current) return;
+    cartCardRef.current.scrollTop = 0;
+  }, [cartOpen, checkoutView]);
 
   useEffect(() => {
     try {
@@ -496,7 +502,7 @@ export default function ShopPage({ currentUser }) {
 
       {cartOpen && (
         <div className="cart-modal" role="dialog" aria-modal="true" aria-label="ShopNest checkout">
-          <section className={`cart-modal-card ${checkoutView !== 'cart' ? 'is-checkout-flow' : ''} ${checkoutView === 'review' && cart.length <= 4 ? 'is-compact-order' : ''}`}>
+          <section ref={cartCardRef} className={`cart-modal-card ${checkoutView !== 'cart' ? 'is-checkout-flow' : ''} ${checkoutView === 'review' && cart.length <= 4 ? 'is-compact-order' : ''}`}>
             {checkoutView === 'cart' && (
               <>
                 <div className="cart-modal-header"><h2 className="drawer-title">Your Items</h2><button className="cart-close-btn" type="button" onClick={closeCart} aria-label="Close checkout">×</button></div>
