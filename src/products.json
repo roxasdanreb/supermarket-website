@@ -1,0 +1,816 @@
+[
+  {
+    "id": 1,
+    "name": "Apple",
+    "category": "Fruits",
+    "price": 35,
+    "image": "assets/Fruits/image-1796721492830.png"
+  },
+  {
+    "id": 2,
+    "name": "Orange",
+    "category": "Fruits",
+    "price": 45,
+    "image": "assets/Fruits/image-1796721512641.png"
+  },
+  {
+    "id": 3,
+    "name": "Grapes",
+    "category": "Fruits",
+    "price": 170,
+    "image": "assets/Fruits/image-1796721543736.png"
+  },
+  {
+    "id": 16,
+    "name": "Pears",
+    "category": "Fruits",
+    "price": 45,
+    "image": "assets/Fruits/image-1796721596697.png"
+  },
+  {
+    "id": 17,
+    "name": "Banana",
+    "category": "Fruits",
+    "price": 12,
+    "image": "assets/Fruits/image-1796721613311.png"
+  },
+  {
+    "id": 18,
+    "name": "Mango",
+    "category": "Fruits",
+    "price": 65,
+    "image": "assets/Fruits/image-1796721629700.png"
+  },
+  {
+    "id": 19,
+    "name": "Lemon",
+    "category": "Fruits",
+    "price": 30,
+    "image": "assets/Fruits/image-1796721658288.png"
+  },
+  {
+    "id": 20,
+    "name": "Watermelon",
+    "category": "Fruits",
+    "price": 160,
+    "image": "assets/Fruits/image-1796721679935.png"
+  },
+  {
+    "id": 21,
+    "name": "Papaya",
+    "category": "Fruits",
+    "price": 75,
+    "image": "assets/Fruits/image-1796721746756.png"
+  },
+  {
+    "id": 22,
+    "name": "Pineapple",
+    "category": "Fruits",
+    "price": 140,
+    "image": "assets/Fruits/image-1796721786428.png"
+  },
+  {
+    "id": 23,
+    "name": "Melon",
+    "category": "Fruits",
+    "price": 110,
+    "image": "assets/Fruits/image-1796721817992.png"
+  },
+  {
+    "id": 24,
+    "name": "Dalandan",
+    "category": "Fruits",
+    "price": 25,
+    "image": "assets/Fruits/image-1796721851500.png"
+  },
+  {
+    "id": 25,
+    "name": "Dragonfruit",
+    "category": "Fruits",
+    "price": 60,
+    "image": "assets/Fruits/image-1796721914466.png"
+  },
+  {
+    "id": 26,
+    "name": "Tomato",
+    "category": "Vegetables",
+    "price": 12,
+    "image": "assets/Vegetables/tomato.png"
+  },
+  {
+    "id": 27,
+    "name": "Red Onion",
+    "category": "Vegetables",
+    "price": 15,
+    "image": "assets/Vegetables/red-onion.png"
+  },
+  {
+    "id": 28,
+    "name": "Garlic",
+    "category": "Vegetables",
+    "price": 15,
+    "image": "assets/Vegetables/garlic.png"
+  },
+  {
+    "id": 29,
+    "name": "Eggplant",
+    "category": "Vegetables",
+    "price": 20,
+    "image": "assets/Vegetables/eggplant.png"
+  },
+  {
+    "id": 30,
+    "name": "Squash",
+    "category": "Vegetables",
+    "price": 60,
+    "image": "assets/Vegetables/squash.png"
+  },
+  {
+    "id": 31,
+    "name": "Bell Pepper",
+    "category": "Vegetables",
+    "price": 35,
+    "image": "assets/Vegetables/bell-pepper.png"
+  },
+  {
+    "id": 32,
+    "name": "Ampalaya",
+    "category": "Vegetables",
+    "price": 30,
+    "image": "assets/Vegetables/ampalaya.png"
+  },
+  {
+    "id": 33,
+    "name": "Sitaw",
+    "category": "Vegetables",
+    "price": 22,
+    "image": "assets/Vegetables/sitaw.png"
+  },
+  {
+    "id": 34,
+    "name": "Carrot",
+    "category": "Vegetables",
+    "price": 25,
+    "image": "assets/Vegetables/carrot.png"
+  },
+  {
+    "id": 35,
+    "name": "Upo",
+    "category": "Vegetables",
+    "price": 75,
+    "image": "assets/Vegetables/upo.png"
+  },
+  {
+    "id": 36,
+    "name": "Potato",
+    "category": "Vegetables",
+    "price": 25,
+    "image": "assets/Vegetables/potato.png"
+  },
+  {
+    "id": 37,
+    "name": "Cabbage",
+    "category": "Vegetables",
+    "price": 65,
+    "image": "assets/Vegetables/cabbage.png"
+  },
+  {
+    "id": 38,
+    "name": "Kangkong",
+    "category": "Vegetables",
+    "price": 25,
+    "image": "assets/Vegetables/kangkong.png"
+  },
+  {
+    "id": 39,
+    "name": "Sayote",
+    "category": "Vegetables",
+    "price": 20,
+    "image": "assets/Vegetables/sayote.png"
+  },
+  {
+    "id": 40,
+    "name": "Pechay",
+    "category": "Vegetables",
+    "price": 20,
+    "image": "assets/Vegetables/pechay.png"
+  },
+  {
+    "id": 41,
+    "name": "Baguio Beans",
+    "category": "Vegetables",
+    "price": 30,
+    "image": "assets/Vegetables/baguio-beans.png"
+  },
+  {
+    "id": 42,
+    "name": "Wilkins Pure Bottled Water",
+    "category": "Drinks",
+    "price": 11,
+    "image": "assets/Drinks/wilkins-pure-bottle-water.png"
+  },
+  {
+    "id": 70,
+    "name": "Nature's Spring Bottled Water",
+    "category": "Drinks",
+    "price": 10.5,
+    "image": "assets/Drinks/natures-spring-bottle-water.png"
+  },
+  {
+    "id": 71,
+    "name": "Absolute Bottled Water",
+    "category": "Drinks",
+    "price": 16.75,
+    "image": "assets/Drinks/absolute-bottle-water.png"
+  },
+  {
+    "id": 72,
+    "name": "Summit Bottled Water",
+    "category": "Drinks",
+    "price": 12,
+    "image": "assets/Drinks/summit-bottle-water.png"
+  },
+  {
+    "id": 43,
+    "name": "Coke Bottle Soda",
+    "category": "Drinks",
+    "price": 66.95,
+    "image": "assets/Drinks/coke-bottle-soda.png"
+  },
+  {
+    "id": 44,
+    "name": "Pepsi Bottle Soda",
+    "category": "Drinks",
+    "price": 66.25,
+    "image": "assets/Drinks/pepsi-bottle-soda.png"
+  },
+  {
+    "id": 56,
+    "name": "Sprite Bottle Soda",
+    "category": "Drinks",
+    "price": 69.5,
+    "image": "assets/Drinks/sprite-bottle-soda.png"
+  },
+  {
+    "id": 57,
+    "name": "Royal Bottle Soda",
+    "category": "Drinks",
+    "price": 69.5,
+    "image": "assets/Drinks/royal-bottle-soda.png"
+  },
+  {
+    "id": 58,
+    "name": "Mountain Dew Bottle Soda",
+    "category": "Drinks",
+    "price": 64.25,
+    "image": "assets/Drinks/mountain-dew-bottle-soda.png"
+  },
+  {
+    "id": 59,
+    "name": "Coke Can Soda",
+    "category": "Drinks",
+    "price": 35.95,
+    "image": "assets/Drinks/coke-can-soda.png"
+  },
+  {
+    "id": 60,
+    "name": "Mountain Dew Can Soda",
+    "category": "Drinks",
+    "price": 31.75,
+    "image": "assets/Drinks/mountain-dew-can-soda.png"
+  },
+  {
+    "id": 61,
+    "name": "Pepsi Can Soda",
+    "category": "Drinks",
+    "price": 36.5,
+    "image": "assets/Drinks/pepsi-can-soda.png"
+  },
+  {
+    "id": 45,
+    "name": "Del Monte Pineapple Fruit Juice",
+    "category": "Drinks",
+    "price": 38,
+    "image": "assets/Drinks/del-monte-pineapple-fruit-juice.png"
+  },
+  {
+    "id": 46,
+    "name": "C2 Iced Tea",
+    "category": "Drinks",
+    "price": 34,
+    "image": "assets/Drinks/c2-iced-tea.png"
+  },
+  {
+    "id": 63,
+    "name": "Nestea Iced Tea",
+    "category": "Drinks",
+    "price": 27,
+    "image": "assets/Drinks/nestea-iced-tea.png"
+  },
+  {
+    "id": 64,
+    "name": "Lipton Iced Tea",
+    "category": "Drinks",
+    "price": 31.5,
+    "image": "assets/Drinks/lipton-iced-tea.png"
+  },
+  {
+    "id": 47,
+    "name": "Mogu Mogu",
+    "category": "Drinks",
+    "price": 47,
+    "image": "assets/Drinks/mogu-mogu.png"
+  },
+  {
+    "id": 48,
+    "name": "Nescafe in Can",
+    "category": "Drinks",
+    "price": 38,
+    "image": "assets/Drinks/nescafe-in-can.png"
+  },
+  {
+    "id": 65,
+    "name": "Kopiko Lucky Day",
+    "category": "Drinks",
+    "price": 26.5,
+    "image": "assets/Drinks/kopiko-lucky-day.png"
+  },
+  {
+    "id": 66,
+    "name": "Starbucks Bottled Coffee",
+    "category": "Drinks",
+    "price": 149.5,
+    "image": "assets/Drinks/starbucks-bottled-coffee.png"
+  },
+  {
+    "id": 67,
+    "name": "Great Taste Bottled Coffee",
+    "category": "Drinks",
+    "price": 20.5,
+    "image": "assets/Drinks/great-taste-bottled-coffee.png"
+  },
+  {
+    "id": 49,
+    "name": "Yakult",
+    "category": "Drinks",
+    "price": 11.5,
+    "image": "assets/Drinks/yakult.png"
+  },
+  {
+    "id": 50,
+    "name": "Dutch Mill (Yogurt Drink)",
+    "category": "Drinks",
+    "price": 20.75,
+    "image": "assets/Drinks/dutch-mill.png"
+  },
+  {
+    "id": 51,
+    "name": "Delight (Dutch Mill Delight)",
+    "category": "Drinks",
+    "price": 46.5,
+    "image": "assets/Drinks/delight.png"
+  },
+  {
+    "id": 54,
+    "name": "Chuckie",
+    "category": "Drinks",
+    "price": 33.95,
+    "image": "assets/Drinks/chuckie.png"
+  },
+  {
+    "id": 55,
+    "name": "Bear Brand Fresh / Sterilized Milk",
+    "category": "Drinks",
+    "price": 30.5,
+    "image": "assets/Drinks/bear-brand-fresh-milk.png"
+  },
+  {
+    "id": 68,
+    "name": "Nestle Fresh Milk",
+    "category": "Drinks",
+    "price": 121.5,
+    "image": "assets/Drinks/nestle-fresh-milk.png"
+  },
+  {
+    "id": 52,
+    "name": "Gatorade",
+    "category": "Drinks",
+    "price": 37.5,
+    "image": "assets/Drinks/gatorade.png"
+  },
+  {
+    "id": 53,
+    "name": "Pocari Sweat",
+    "category": "Drinks",
+    "price": 49.5,
+    "image": "assets/Drinks/pocari-sweat.png"
+  },
+  {
+    "id": 73,
+    "name": "White Loaf Bread (Tasty)",
+    "description": "600g (Gardenia Classic)",
+    "category": "Breads & Biscuits",
+    "price": 93.25,
+    "image": "assets/Breads & Biscuits/white-loaf-bread-tasty.png"
+  },
+  {
+    "id": 74,
+    "name": "Burger Buns",
+    "description": "330g / 6 pcs (Gardenia)",
+    "category": "Breads & Biscuits",
+    "price": 60.5,
+    "image": "assets/Breads & Biscuits/burger-buns.png"
+  },
+  {
+    "id": 75,
+    "name": "Hotdog Buns",
+    "description": "330g / 6 pcs (Gardenia)",
+    "category": "Breads & Biscuits",
+    "price": 49.5,
+    "image": "assets/Breads & Biscuits/hotdog-buns.png"
+  },
+  {
+    "id": 76,
+    "name": "Cinnamon Rolls",
+    "description": "300g (Bakeline Gourmet)",
+    "category": "Breads & Biscuits",
+    "price": 195,
+    "image": "assets/Breads & Biscuits/cinnamon-rolls.png"
+  },
+  {
+    "id": 77,
+    "name": "Hopia Mongo",
+    "description": "1 Box (Eng Bee Tin)",
+    "category": "Breads & Biscuits",
+    "price": 66,
+    "image": "assets/Breads & Biscuits/hopia-mongo.png"
+  },
+  {
+    "id": 78,
+    "name": "Choco Pie",
+    "description": "164g / 6 pcs (Lotte)",
+    "category": "Breads & Biscuits",
+    "price": 86,
+    "image": "assets/Breads & Biscuits/choco-pie.png"
+  },
+  {
+    "id": 79,
+    "name": "Lemon Square Cheese Cake",
+    "description": "38g × 10 pcs (Cheesycake)",
+    "category": "Breads & Biscuits",
+    "price": 109.5,
+    "image": "assets/Breads & Biscuits/lemon-square-cheese-cake.png"
+  },
+  {
+    "id": 80,
+    "name": "Fudgee Barr",
+    "description": "41g–42g × 10 pcs",
+    "category": "Breads & Biscuits",
+    "price": 87.1,
+    "image": "assets/Breads & Biscuits/fudgee-barr.png"
+  },
+  {
+    "id": 81,
+    "name": "Monde Mamon",
+    "description": "48g × 4 pcs",
+    "category": "Breads & Biscuits",
+    "price": 70,
+    "image": "assets/Breads & Biscuits/monde-mamon.png"
+  },
+  {
+    "id": 82,
+    "name": "Richoco",
+    "description": "48g (Chocolate Wafer)",
+    "category": "Breads & Biscuits",
+    "price": 12.5,
+    "image": "assets/Breads & Biscuits/richoco.png"
+  },
+  {
+    "id": 83,
+    "name": "Eggnog",
+    "description": "18g × 10 pcs (Nissin)",
+    "category": "Breads & Biscuits",
+    "price": 73.25,
+    "image": "assets/Breads & Biscuits/eggnog.png"
+  },
+  {
+    "id": 84,
+    "name": "Bingo",
+    "description": "28g × 10 pcs (Nissin)",
+    "category": "Breads & Biscuits",
+    "price": 71.5,
+    "image": "assets/Breads & Biscuits/bingo.png"
+  },
+  {
+    "id": 85,
+    "name": "Rebisco Sandwich",
+    "description": "32g × 10 pcs",
+    "category": "Breads & Biscuits",
+    "price": 72.5,
+    "image": "assets/Breads & Biscuits/rebisco-sandwich.png"
+  },
+  {
+    "id": 86,
+    "name": "Cream-O",
+    "description": "30g × 10 pcs",
+    "category": "Breads & Biscuits",
+    "price": 79.5,
+    "image": "assets/Breads & Biscuits/cream-o.png"
+  },
+  {
+    "id": 87,
+    "name": "Oreo",
+    "description": "29.4g × 9 pcs",
+    "category": "Breads & Biscuits",
+    "price": 74.95,
+    "image": "assets/Breads & Biscuits/oreo.png"
+  },
+  {
+    "id": 88,
+    "name": "Hansel",
+    "description": "32g × 10 pcs",
+    "category": "Breads & Biscuits",
+    "price": 72.5,
+    "image": "assets/Breads & Biscuits/hansel.png"
+  },
+  {
+    "id": 89,
+    "name": "Fita",
+    "description": "30g × 10 pcs",
+    "category": "Breads & Biscuits",
+    "price": 67.5,
+    "image": "assets/Breads & Biscuits/fita-biscuit.png"
+  },
+  {
+    "id": 90,
+    "name": "Magic Flakes",
+    "description": "28g × 10 pcs",
+    "category": "Breads & Biscuits",
+    "price": 64.5,
+    "image": "assets/Breads & Biscuits/magic-flakes.png"
+  },
+  {
+    "id": 91,
+    "name": "SkyFlakes",
+    "description": "25g × 10 pcs",
+    "category": "Breads & Biscuits",
+    "price": 67.5,
+    "image": "assets/Breads & Biscuits/skyflakes.png"
+  },
+  {
+    "id": 92,
+    "name": "Pocky",
+    "description": "39g Box (Glico)",
+    "category": "Breads & Biscuits",
+    "price": 49.5,
+    "image": "assets/Breads & Biscuits/pocky.png"
+  },
+  {
+    "id": 93,
+    "name": "Pepero",
+    "description": "32g–39g Box (Lotte)",
+    "category": "Breads & Biscuits",
+    "price": 50,
+    "image": "assets/Breads & Biscuits/pepero.png"
+  },
+  {
+    "id": 94,
+    "name": "Stick-O",
+    "description": "380g Jar (Wafer Stick Jr.)",
+    "category": "Breads & Biscuits",
+    "price": 99.5,
+    "image": "assets/Breads & Biscuits/stick-o.png"
+  },
+  {
+    "id": 95,
+    "name": "Lemon Square Inipit",
+    "description": "21g × 10 pcs",
+    "category": "Breads & Biscuits",
+    "price": 67.5,
+    "image": "assets/Breads & Biscuits/lemon-square-inipit.png"
+  },
+  {
+    "id": 96,
+    "name": "Lemon Square Brownies",
+    "description": "30g × 10 pcs (Fun Square)",
+    "category": "Breads & Biscuits",
+    "price": 104.5,
+    "image": "assets/Breads & Biscuits/lemon-square-brownies-biscuits.png"
+  },
+  {
+    "id": 97,
+    "name": "Fibisco Marie Biscuits",
+    "description": "10 pcs",
+    "category": "Breads & Biscuits",
+    "price": 72,
+    "image": "assets/Breads & Biscuits/fibisco-marie-biscuits.png"
+  },
+  {
+    "id": 98,
+    "name": "BreadStix",
+    "description": "20g × 10 pcs (Nissin)",
+    "category": "Breads & Biscuits",
+    "price": 69.5,
+    "image": "assets/Breads & Biscuits/breadstix.png"
+  },
+  {
+    "id": 100,
+    "name": "Pork Belly (Liempo)",
+    "description": "1 kg",
+    "category": "Meats",
+    "price": 499,
+    "image": "assets/Meats/pork-belly-liempo.png"
+  },
+  {
+    "id": 101,
+    "name": "Pork Chop",
+    "description": "1 kg",
+    "category": "Meats",
+    "price": 430,
+    "image": "assets/Meats/pork-chop.png"
+  },
+  {
+    "id": 102,
+    "name": "Pork Kasim (Shoulder)",
+    "description": "1 kg",
+    "category": "Meats",
+    "price": 399,
+    "image": "assets/Meats/pork-kasim-shoulder.png"
+  },
+  {
+    "id": 103,
+    "name": "Pork Pigue (Ham / Leg)",
+    "description": "1 kg",
+    "category": "Meats",
+    "price": 409,
+    "image": "assets/Meats/pork-pigue-ham-leg.png"
+  },
+  {
+    "id": 104,
+    "name": "Pork Tenderloin (Lomo)",
+    "description": "1 kg",
+    "category": "Meats",
+    "price": 525,
+    "image": "assets/Meats/pork-tenderloin-lomo.png"
+  },
+  {
+    "id": 105,
+    "name": "Pork Spareribs",
+    "description": "1 kg",
+    "category": "Meats",
+    "price": 379,
+    "image": "assets/Meats/pork-spareribs.png"
+  },
+  {
+    "id": 106,
+    "name": "Ground Pork (Giniling)",
+    "description": "1 kg",
+    "category": "Meats",
+    "price": 390,
+    "image": "assets/Meats/ground-pork-giniling.png"
+  },
+  {
+    "id": 107,
+    "name": "Pork Knuckles (Pata)",
+    "description": "1 kg",
+    "category": "Meats",
+    "price": 359,
+    "image": "assets/Meats/pork-knuckles-pata.png"
+  },
+  {
+    "id": 108,
+    "name": "Pork Ears & Mask (Mascara)",
+    "description": "1 kg",
+    "category": "Meats",
+    "price": 185,
+    "image": "assets/Meats/pork-ears-mask-mascara.png"
+  },
+  {
+    "id": 109,
+    "name": "Whole Chicken (Dressed)",
+    "description": "1 kg",
+    "category": "Meats",
+    "price": 300.3,
+    "image": "assets/Meats/whole-chicken-dressed.png"
+  },
+  {
+    "id": 110,
+    "name": "Chicken Thigh",
+    "description": "1 kg",
+    "category": "Meats",
+    "price": 237.13,
+    "image": "assets/Meats/chicken-thigh.png"
+  },
+  {
+    "id": 111,
+    "name": "Chicken Drumstick (Leg)",
+    "description": "1 kg",
+    "category": "Meats",
+    "price": 231.74,
+    "image": "assets/Meats/chicken-drumstick-leg.png"
+  },
+  {
+    "id": 112,
+    "name": "Chicken Wings",
+    "description": "1 kg",
+    "category": "Meats",
+    "price": 231.96,
+    "image": "assets/Meats/chicken-wings.png"
+  },
+  {
+    "id": 113,
+    "name": "Chicken Leg Quarter",
+    "description": "1 kg",
+    "category": "Meats",
+    "price": 228.8,
+    "image": "assets/Meats/chicken-leg-quarter.png"
+  },
+  {
+    "id": 114,
+    "name": "Chicken Liver & Gizzard (Atay at Balunan)",
+    "description": "1 kg",
+    "category": "Meats",
+    "price": 195,
+    "image": "assets/Meats/chicken-liver-gizzard.png"
+  },
+  {
+    "id": 115,
+    "name": "Beef Brisket (Punta y Pecho)",
+    "description": "1 kg",
+    "category": "Meats",
+    "price": 690,
+    "image": "assets/Meats/beef-brisket-punta-y-pecho.png"
+  },
+  {
+    "id": 116,
+    "name": "Beef Tapa Strips (Sirloin / Round)",
+    "description": "1 kg",
+    "category": "Meats",
+    "price": 730,
+    "image": "assets/Meats/beef-tapa-strips-sirloin-round.png"
+  },
+  {
+    "id": 117,
+    "name": "Ground Beef (Giniling)",
+    "description": "1 kg",
+    "category": "Meats",
+    "price": 730,
+    "image": "assets/Meats/ground-beef-giniling.png"
+  },
+  {
+    "id": 118,
+    "name": "Hotdogs (Regular, Cheese, Jumbo)",
+    "description": "1 kg",
+    "category": "Meats",
+    "price": 189,
+    "image": "assets/Meats/hotdogs-regular-cheese-jumbo.png"
+  },
+  {
+    "id": 119,
+    "name": "Tocino",
+    "description": "225 g",
+    "category": "Meats",
+    "price": 97.5,
+    "image": "assets/Meats/tocino.png"
+  },
+  {
+    "id": 120,
+    "name": "Longganisa",
+    "description": "250 g",
+    "category": "Meats",
+    "price": 92,
+    "image": "assets/Meats/longganisa.png"
+  },
+  {
+    "id": 121,
+    "name": "Bacon",
+    "description": "200 g",
+    "category": "Meats",
+    "price": 185,
+    "image": "assets/Meats/bacon.png"
+  },
+  {
+    "id": 122,
+    "name": "Burger Patties",
+    "description": "228 g",
+    "category": "Meats",
+    "price": 71.5,
+    "image": "assets/Meats/burger-patties.png"
+  },
+  {
+    "id": 123,
+    "name": "Nuggets (Chicken)",
+    "description": "200 g",
+    "category": "Meats",
+    "price": 114,
+    "image": "assets/Meats/nuggets-chicken.png"
+  },
+  {
+    "id": 124,
+    "name": "Luncheon Meat / Spam",
+    "description": "340 g",
+    "category": "Meats",
+    "price": 227.5,
+    "image": "assets/Meats/luncheon-meat-spam.png"
+  }
+]

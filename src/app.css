@@ -1,0 +1,54 @@
+.cat-mini-badge {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #E9EEE5;
+  font-size: clamp(24px, 2vw, 32px);
+}
+
+.product-details {
+  flex-direction: column;
+  align-items: stretch;
+  padding: 0;
+}
+
+.product-text-button {
+  height: 100%;
+}
+
+.product-image-button {
+  height: 100%;
+}
+
+.empty-cart-msg {
+  padding: 18px;
+  color: #53604D;
+  text-align: center;
+}
+
+.checkout-success-view {
+  position: relative;
+  min-height: 320px;
+  display: grid;
+  place-items: center;
+}
+
+.checkout-success-view > .cart-close-btn {
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+
+.checkout-success-content {
+  max-width: 430px;
+  text-align: center;
+}
+
+.checkout-success-content .checkout-btn {
+  margin: 18px auto 10px;
+  text-decoration: none;
+}
+
+.profile-photo-select {
+  text-align: center;
+}

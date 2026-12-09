@@ -1,0 +1,57 @@
+<svg viewBox="0 0 340 165" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="sticker-border" x="-15%" y="-15%" width="130%" height="130%">
+      <feMorphology in="SourceAlpha" operator="dilate" radius="4.2" result="dilated" />
+      <feFlood flood-color="#FAF7EE" result="creamColor" />
+      <feComposite in="creamColor" in2="dilated" operator="in" result="stickerOutline" />
+      <feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#4A5240" flood-opacity="0.14" />
+      <feMerge>
+        <feMergeNode in="stickerOutline" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g filter="url(#sticker-border)">
+    <line x1="215" y1="22" x2="219" y2="13" stroke="#4D4A3E" stroke-width="2.6" stroke-linecap="round" />
+    <line x1="221" y1="26" x2="229" y2="19" stroke="#4D4A3E" stroke-width="2.6" stroke-linecap="round" />
+    <line x1="225" y1="33" x2="234" y2="30" stroke="#4D4A3E" stroke-width="2.6" stroke-linecap="round" />
+    <path d="M126 55 C115 44, 117 29, 130 33 C133 23, 147 26, 147 38 C154 43, 148 56, 136 56 Z" fill="#637C58" stroke="#4D4A3E" stroke-width="2.5" stroke-linejoin="round" />
+    <path d="M133 49 C130 42, 131 36, 134 33 M139 48 C139 42, 141 37, 143 35" stroke="#4D4A3E" stroke-width="1.8" stroke-linecap="round" />
+    <g transform="rotate(-8 162 42)">
+      <polygon points="148,26 160,17 175,21 163,30" fill="#F2EFE4" stroke="#4D4A3E" stroke-width="2.4" stroke-linejoin="round" />
+      <polygon points="163,30 175,21 180,31 168,36" fill="#D5DEC8" stroke="#4D4A3E" stroke-width="2.4" stroke-linejoin="round" />
+      <rect x="148" y="30" width="16" height="27" fill="#FAF7EE" stroke="#4D4A3E" stroke-width="2.4" stroke-linejoin="round" />
+      <polygon points="164,30 180,31 180,56 164,57" fill="#DCE4D0" stroke="#4D4A3E" stroke-width="2.4" stroke-linejoin="round" />
+      <text x="167" y="47" fill="#4D4A3E" font-family="Fredoka, sans-serif" font-size="10" font-weight="700">M</text>
+    </g>
+    <g transform="rotate(24 195 36)">
+      <rect x="184" y="16" width="21" height="44" rx="10.5" fill="#E39E54" stroke="#4D4A3E" stroke-width="2.5" />
+      <path d="M189 26 Q195 24 200 28 M189 34 Q195 32 200 36 M189 42 Q195 40 200 44" stroke="#4D4A3E" stroke-width="2" stroke-linecap="round" />
+    </g>
+    <circle cx="203" cy="51" r="11.5" fill="#E67E45" stroke="#4D4A3E" stroke-width="2.5" />
+    <path d="M201 40 C202 37, 206 37, 207 40" stroke="#5A7750" stroke-width="2.2" stroke-linecap="round" />
+    <path d="M126 57 L214 57 L204 89 C202.5 93.5, 198.5 96, 193.5 96 L146.5 96 C141.5 96, 137.5 93.5, 136 89 Z" fill="#647B57" stroke="#4D4A3E" stroke-width="2.6" stroke-linejoin="round" />
+    <rect x="122" y="51" width="96" height="8.5" rx="4.25" fill="#768F68" stroke="#4D4A3E" stroke-width="2.5" />
+    <path d="M153 75 Q156.5 70 160 75 M179 75 Q182.5 70 186 75" stroke="#FAF7EE" stroke-width="2.4" stroke-linecap="round" />
+    <path d="M167 77 Q169.5 81.5 172 77" stroke="#FAF7EE" stroke-width="2.3" stroke-linecap="round" />
+    <ellipse cx="149" cy="80" rx="4" ry="2.4" fill="#E68B73" opacity="0.85" />
+    <ellipse cx="190" cy="80" rx="4" ry="2.4" fill="#E68B73" opacity="0.85" />
+    <g transform="translate(99, 86)">
+      <circle cx="0" cy="-6.5" r="4.2" fill="#FAF7EE" stroke="#4D4A3E" stroke-width="1.8" />
+      <circle cx="6.2" cy="-2" r="4.2" fill="#FAF7EE" stroke="#4D4A3E" stroke-width="1.8" />
+      <circle cx="3.8" cy="5.3" r="4.2" fill="#FAF7EE" stroke="#4D4A3E" stroke-width="1.8" />
+      <circle cx="-3.8" cy="5.3" r="4.2" fill="#FAF7EE" stroke="#4D4A3E" stroke-width="1.8" />
+      <circle cx="-6.2" cy="-2" r="4.2" fill="#FAF7EE" stroke="#4D4A3E" stroke-width="1.8" />
+      <circle cx="0" cy="0" r="3.6" fill="#E5A254" stroke="#4D4A3E" stroke-width="1.6" />
+    </g>
+    <text x="170" y="128" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="40" letter-spacing="-0.5">
+      <tspan fill="#4A4E3D">Shop</tspan><tspan fill="#859B79">Nest</tspan>
+    </text>
+    <g transform="translate(256, 98)">
+      <path d="M0 10 C-2 3, 2 -4, 9 -5 C9 2, 4 8, 0 10 Z" fill="#779169" stroke="#4D4A3E" stroke-width="2" stroke-linejoin="round" />
+      <path d="M2 10 C6 6, 13 5, 16 9 C12 13, 5 13, 2 10 Z" fill="#89A47B" stroke="#4D4A3E" stroke-width="2" stroke-linejoin="round" />
+    </g>
+    <path d="M112 136 Q170 148 228 136" stroke="#7A8F6E" stroke-width="3.2" stroke-linecap="round" />
+  </g>
+</svg>

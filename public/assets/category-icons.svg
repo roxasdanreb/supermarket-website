@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <g id="icon-fruits">
+      <circle cx="50" cy="50" r="47" fill="#637956" stroke="#FAF8F1" stroke-width="4" />
+      <line x1="25" y1="24" x2="22" y2="17" stroke="#FAF8F1" stroke-width="2.5" stroke-linecap="round" />
+      <line x1="31" y1="22" x2="31" y2="14" stroke="#FAF8F1" stroke-width="2.5" stroke-linecap="round" />
+      <path d="M58 20 C62 14, 71 14, 73 20 C68 23, 62 23, 58 20 Z" fill="#FAF8F1" />
+      <circle cx="77" cy="27" r="2.2" fill="#FAF8F1" />
+      <path d="M43 32 C30 29, 21 38, 22 52 C23 66, 33 73, 43 71 C53 73, 63 66, 64 52 C65 38, 56 29, 43 32 Z" fill="#D85B48" stroke="#3F3D34" stroke-width="2.8" />
+      <path d="M43 32 C43 24, 46 19, 50 18" stroke="#3F3D34" stroke-width="2.8" stroke-linecap="round" />
+      <path d="M44 25 C49 20, 56 21, 57 26 C52 29, 47 28, 44 25 Z" fill="#829D72" stroke="#3F3D34" stroke-width="2.3" />
+      <path d="M29 41 C28 45, 28 49, 30 52" stroke="#F8B4A8" stroke-width="2.5" stroke-linecap="round" />
+      <circle cx="67" cy="58" r="15" fill="#F09C59" stroke="#3F3D34" stroke-width="2.8" />
+      <path d="M65 44 C69 47, 71 53, 69 60" stroke="#3F3D34" stroke-width="2.2" stroke-linecap="round" fill="none" />
+      <circle cx="38" cy="67" r="6" fill="#C5D89D" stroke="#3F3D34" stroke-width="2.4" />
+      <circle cx="48" cy="67" r="6" fill="#C5D89D" stroke="#3F3D34" stroke-width="2.4" />
+      <circle cx="57" cy="68" r="6" fill="#C5D89D" stroke="#3F3D34" stroke-width="2.4" />
+      <circle cx="43" cy="75" r="6" fill="#B5CA8A" stroke="#3F3D34" stroke-width="2.4" />
+      <circle cx="53" cy="75" r="6" fill="#B5CA8A" stroke="#3F3D34" stroke-width="2.4" />
+      <circle cx="48" cy="82" r="5.5" fill="#A6BC7A" stroke="#3F3D34" stroke-width="2.4" />
+    </g>
+    <g id="icon-vegetables">
+      <circle cx="50" cy="50" r="47" fill="#637956" stroke="#FAF8F1" stroke-width="4" />
+      <circle cx="24" cy="31" r="2.2" fill="#FAF8F1" />
+      <path d="M72 24 C76 19, 82 20, 82 25 C78 27, 74 26, 72 24 Z" fill="#FAF8F1" />
+      <path d="M27 56 C19 49, 20 36, 29 33 C30 23, 42 19, 50 25 C58 19, 70 23, 71 33 C80 36, 81 49, 73 56 C70 65, 30 65, 27 56 Z" fill="#B4CE8B" stroke="#3F3D34" stroke-width="2.8" stroke-linejoin="round" />
+      <path d="M40 54 C38 43, 39 35, 43 30 M50 55 L50 28 M60 54 C62 43, 61 35, 57 30" stroke="#5F7950" stroke-width="2.2" stroke-linecap="round" />
+      <g transform="rotate(34 64 56)">
+        <path d="M55 34 L73 34 L67 78 C66 82, 62 82, 61 78 Z" fill="#EA8445" stroke="#3F3D34" stroke-width="2.8" stroke-linejoin="round" />
+        <path d="M58 45 L65 45 M63 55 L70 55 M59 64 L65 64" stroke="#3F3D34" stroke-width="2.2" stroke-linecap="round" />
+        <path d="M64 34 C60 26, 56 23, 55 20 M64 34 C64 25, 64 21, 65 18 M64 34 C68 26, 72 23, 73 20" stroke="#769463" stroke-width="2.6" stroke-linecap="round" />
+      </g>
+      <circle cx="41" cy="64" r="15.5" fill="#DF5A47" stroke="#3F3D34" stroke-width="2.8" />
+      <path d="M41 49 L35 45 L39 51 L33 54 L41 53 L48 54 L43 51 L47 45 Z" fill="#638053" stroke="#3F3D34" stroke-width="2" stroke-linejoin="round" />
+      <path d="M31 58 C30 61, 30 64, 32 67" stroke="#F8B4A8" stroke-width="2.3" stroke-linecap="round" />
+    </g>
+    <g id="icon-drinks">
+      <circle cx="50" cy="50" r="47" fill="#637956" stroke="#FAF8F1" stroke-width="4" />
+      <line x1="72" y1="22" x2="76" y2="16" stroke="#FAF8F1" stroke-width="2.4" stroke-linecap="round" />
+      <line x1="77" y1="27" x2="83" y2="24" stroke="#FAF8F1" stroke-width="2.4" stroke-linecap="round" />
+      <polygon points="27,34 39,23 55,26 44,37" fill="#FAF8F1" stroke="#3F3D34" stroke-width="2.6" stroke-linejoin="round" />
+      <polygon points="44,37 55,26 60,37 49,40" fill="#DCE4D2" stroke="#3F3D34" stroke-width="2.6" stroke-linejoin="round" />
+      <rect x="27" y="37" width="17" height="39" fill="#FAF8F1" stroke="#3F3D34" stroke-width="2.6" stroke-linejoin="round" />
+      <polygon points="44,37 60,37 60,75 44,76" fill="#DCE4D2" stroke="#3F3D34" stroke-width="2.6" stroke-linejoin="round" />
+      <path d="M28 50 C33 49, 36 53, 33 58 C30 61, 28 58, 28 50 Z M44 61 C49 59, 54 63, 52 69 C49 73, 44 70, 44 61 Z" fill="#7D986D" />
+      <rect x="63" y="32" width="10" height="6" rx="2" fill="#E89D54" stroke="#3F3D34" stroke-width="2.4" />
+      <path d="M64 38 L72 38 L77 48 L77 73 C77 76, 75 78, 72 78 L64 78 C61 78, 59 76, 59 73 L59 48 Z" fill="#FAF8F1" stroke="#3F3D34" stroke-width="2.6" stroke-linejoin="round" />
+      <path d="M60 53 L76 53 L76 73 C76 75.5, 74.5 77, 72 77 L64 77 C61.5 77, 60 75.5, 60 73 Z" fill="#F2BE7E" />
+    </g>
+    <g id="icon-bakery">
+      <circle cx="50" cy="50" r="47" fill="#637956" stroke="#FAF8F1" stroke-width="4" />
+      <g transform="translate(24, 34)">
+        <circle cx="0" cy="-4.5" r="2.6" fill="#FAF8F1" /><circle cx="4.2" cy="-1.5" r="2.6" fill="#FAF8F1" /><circle cx="2.6" cy="3.8" r="2.6" fill="#FAF8F1" /><circle cx="-2.6" cy="3.8" r="2.6" fill="#FAF8F1" /><circle cx="-4.2" cy="-1.5" r="2.6" fill="#FAF8F1" /><circle cx="0" cy="0" r="2.2" fill="#E5A254" />
+      </g>
+      <path d="M56 20 C60 15, 67 16, 68 21 C63 23, 59 22, 56 20 Z" fill="#FAF8F1" />
+      <g transform="rotate(-32 46 46)">
+        <rect x="21" y="31" width="50" height="30" rx="15" fill="#EEAB63" stroke="#3F3D34" stroke-width="2.8" />
+        <path d="M33 36 Q37 44 33 52 M46 35 Q50 44 46 53 M59 36 Q63 44 59 52" stroke="#3F3D34" stroke-width="2.5" stroke-linecap="round" fill="none" />
+      </g>
+      <g transform="translate(56, 66) rotate(-14)">
+        <path d="M-22 4 C-20 -10, 20 -10, 22 4 C18 11, 10 8, 8 4 C4 8, -4 8, -8 4 C-10 8, -18 11, -22 4 Z" fill="#F3B871" stroke="#3F3D34" stroke-width="2.6" stroke-linejoin="round" />
+        <path d="M-9 -5 L-7 5 M0 -6 L0 6 M9 -5 L7 5" stroke="#3F3D34" stroke-width="2.2" stroke-linecap="round" />
+      </g>
+    </g>
+    <g id="icon-meat">
+      <circle cx="50" cy="50" r="47" fill="#637956" stroke="#FAF8F1" stroke-width="4" />
+      <line x1="48" y1="22" x2="46" y2="15" stroke="#FAF8F1" stroke-width="2.4" stroke-linecap="round" /><line x1="54" y1="22" x2="56" y2="15" stroke="#FAF8F1" stroke-width="2.4" stroke-linecap="round" />
+      <g transform="rotate(-24 37 52)">
+        <ellipse cx="37" cy="52" rx="19" ry="14" fill="#FAF8F1" stroke="#3F3D34" stroke-width="2.8" />
+        <ellipse cx="37" cy="52" rx="15" ry="10.5" fill="#D56654" stroke="#3F3D34" stroke-width="2.2" />
+        <circle cx="33" cy="51" r="3.8" fill="#FAF8F1" stroke="#3F3D34" stroke-width="2" />
+        <path d="M41 47 C44 49, 45 53, 42 56" stroke="#FAF8F1" stroke-width="2.2" stroke-linecap="round" fill="none" />
+      </g>
+      <g transform="rotate(-22 65 56)">
+        <rect x="61" y="27" width="8" height="18" fill="#FAF8F1" stroke="#3F3D34" stroke-width="2.5" />
+        <circle cx="61" cy="26" r="4.2" fill="#FAF8F1" stroke="#3F3D34" stroke-width="2.5" /><circle cx="69" cy="26" r="4.2" fill="#FAF8F1" stroke="#3F3D34" stroke-width="2.5" />
+        <path d="M54 43 C51 54, 52 72, 65 73 C78 72, 79 54, 76 43 Z" fill="#E39754" stroke="#3F3D34" stroke-width="2.8" stroke-linejoin="round" />
+      </g>
+    </g>
+  </defs>
+</svg>
