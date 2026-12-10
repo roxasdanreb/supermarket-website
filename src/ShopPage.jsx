@@ -634,7 +634,7 @@ export default function ShopPage({ currentUser }) {
                     {advertisementProducts.map((item) => (
                       <article className="checkout-featured-card" key={item.id}>
                         <img src={item.image} alt={item.name} />
-                        <div className="checkout-featured-card-copy"><p>{item.name}</p><strong>{currency(item.price)}</strong><button className="checkout-featured-add" type="button" onClick={() => addToCart(item)}>+ ADD</button></div>
+                        <div className="checkout-featured-card-copy"><p>{item.name}</p><strong>{currency(item.price)}</strong><button className="checkout-featured-add" type="button" onClick={() => { addToCart(item); setCheckoutView('cart'); }}>+ ADD</button></div>
                       </article>
                     ))}
                   </div>
