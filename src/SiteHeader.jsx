@@ -37,6 +37,7 @@ export default function SiteHeader({ currentUser, activePage }) {
 
   const homeHref = activePage === 'home' ? '#home' : 'home.html#home';
   const dealsHref = activePage === 'home' ? '#deals' : 'home.html#deals';
+  const dealsActive = activePage === 'home' && window.location.hash === '#deals';
 
   return (
     <header className={`top-header ${activePage}-header`}>
@@ -44,9 +45,9 @@ export default function SiteHeader({ currentUser, activePage }) {
         <img className="shopnest-logo-image" src="assets/shopnest-logo.svg" alt="ShopNest" />
       </a>
       <nav className="nav-pill" aria-label="Main navigation">
-        <a href={homeHref} className={`nav-link ${activePage === 'home' ? 'active' : ''}`}>Home</a>
+        <a href={homeHref} className={`nav-link ${activePage === 'home' && !dealsActive ? 'active' : ''}`}>Home</a>
         <a href="orders.html" className={`nav-link ${activePage === 'orders' ? 'active' : ''}`}>My Orders</a>
-        <a href={dealsHref} className="nav-link">Deals</a>
+        <a href={dealsHref} className={`nav-link ${dealsActive ? 'active' : ''}`}>Deals</a>
         <a href="help-center.html" className={`nav-link ${activePage === 'help' ? 'active' : ''}`}>Help Center</a>
       </nav>
       <div className="header-actions">
